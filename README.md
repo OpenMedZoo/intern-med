@@ -10,6 +10,10 @@ The model weights are hosted on Hugging Face:
 
 The repository contains the full model (bfloat16, custom code included), the model card, and deployment instructions.
 
+## Paper
+
+**[Intern-Med: Step-Level Credit Assignment for Medical Reasoning](https://arxiv.org/abs/2611.37274)** (arXiv:2611.37274)
+
 ## Usage
 
 The model ships custom code, so `trust_remote_code=True` is required.
@@ -60,3 +64,16 @@ Intern-Med is a research model. Its outputs are for informational purposes only 
 ## License
 
 Apache 2.0. This model is derived from Intern-S2-Preview; please also comply with the base model's license terms.
+
+## Citation
+
+```bibtex
+@misc{yang2026internmed,
+  title={Intern-Med: Step-Level Credit Assignment for Medical Reasoning},
+  author={Shuyun Yang and Rongzhao Zhang and Tao Yang and Yiran Wang and Xiangyu Li and Lantian Zhang and Lu Lu and Yun Zhong and Jinru Ding and Mouxiao Bian and Yi Fu and Zhao Jin and Ming Hu and Yirong Chen and Jie Xu},
+  year={2026},
+  eprint={2611.37274},
+  archivePrefix={arXiv},
+  primaryClass={cs.CL}
+}
+```
